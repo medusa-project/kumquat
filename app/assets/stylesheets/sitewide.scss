@@ -195,3 +195,48 @@ div.alert ul {
     }
   }
 }
+
+.repository-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 150px);
+  justify-content: center;
+  gap: 1.5rem;
+  width: 100%;
+  margin: 1.5rem auto 0;
+  padding: 0;
+  list-style: none;
+}
+
+.repository-grid-item {
+  min-width: 0;
+  text-align: center;
+}
+
+.repository-grid-item > a {
+  display: block;
+  text-decoration: none;
+}
+
+.repository-tile {
+  width: 150px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.repository-title {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .repository-grid {
+    grid-template-columns: repeat(3, 150px);
+  }
+}
+
+@media (max-width: 575.98px) {
+  .repository-grid {
+    grid-template-columns: repeat(2, minmax(0, 150px));
+  }
+}
