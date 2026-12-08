@@ -12,9 +12,15 @@
   - @repositories.each do |repository|
     %li.repository-grid-item
       = link_to repository_path(repository.title.parameterize) do
-        = image_tag repository_tile(repository),
-                    class: 'repository-tile',
-                    alt: "#{repository.title} tile"
+        - tile = repository_tile(repository)
+        - if tile
+          = image_tag tile,
+                      class: 'repository-tile',
+                      alt: ""
+        - else
+          .repository-tile.repository-tile-placeholder
+            = icon_for(:repository)
+        %span.repository-title= repository.title
       .result-type-badge.mb-2
         - public_count = @public_collection_counts[repository.id] || 0
         %span.badge.badge-primary

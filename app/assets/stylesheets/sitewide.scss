@@ -218,10 +218,23 @@ div.alert ul {
 }
 
 .repository-tile {
+  display: block;
   width: 150px;
   max-width: 100%;
   aspect-ratio: 1;
+  margin: 0 auto;
   object-fit: cover;
+}
+
+.repository-tile-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ced4da;
+  border-radius: 0.25rem;
+  background-color: #f8f9fa;
+  color: #13294b;
+  font-size: 3rem;
 }
 
 .repository-title {

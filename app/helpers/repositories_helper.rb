@@ -34,14 +34,11 @@ module RepositoriesHelper
     78 => 'aces-tile.png'
   }.freeze 
 
-  DEFAULT_TILE = 'university-library-tile.png' 
-
   def repository_banner(repository)
     REPOSITORY_BANNERS.fetch(repository.id, DEFAULT_BANNER)
   end
 
   def repository_tile(repository)
-    REPOSITORY_TILES.fetch(repository.id, DEFAULT_TILE)
+    REPOSITORY_TILES[repository.id]
   end
-  
 end
