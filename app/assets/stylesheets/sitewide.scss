@@ -198,8 +198,8 @@ div.alert ul {
 
 .repository-grid {
   display: grid;
-  grid-template-columns: repeat(5, 150px);
-  justify-content: center;
+  grid-template-columns: repeat(6, 150px);
+  justify-content: space-between;
   gap: 1.5rem;
   width: 100%;
   margin: 1.5rem auto 0;
