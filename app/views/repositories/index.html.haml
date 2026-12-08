@@ -6,14 +6,17 @@
   %button.close{"aria-label": "Close", "data-dismiss": "alert", type: "button"}
     %span{"aria-hidden": "true"} &times;
 
-%h1 Digital Collections Repositories 
+%h1 Digital Collections Repositories
 
-- @repositories.each do |repository|
-  %ul.nav-item
-    = link_to repository.title, repository_path(repository.title.parameterize)
-    .result-type-badge.mb-2
-      - public_count = @public_collection_counts[repository.id] || 0
-      %span.badge.badge-primary
-        #{public_count} #{'Collection'.pluralize(public_count)}
-  
+%ul.repository-grid
+  - @repositories.each do |repository|
+    %li.repository-grid-item
+      = link_to repository_path(repository.title.parameterize) do
+        = image_tag repository_tile(repository),
+                    class: 'repository-tile',
+                    alt: "#{repository.title} tile"
+      .result-type-badge.mb-2
+        - public_count = @public_collection_counts[repository.id] || 0
+        %span.badge.badge-primary
+          #{public_count} #{'Collection'.pluralize(public_count)}
 

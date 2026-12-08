@@ -1,4 +1,5 @@
 module RepositoriesHelper
+
   REPOSITORY_BANNERS = {
     22 => 'UniversityArchives.jpg',
     23 => 'rbml-header.jpg',
@@ -14,11 +15,33 @@ module RepositoriesHelper
     # 28 => Medusa Admin
     # 32 => Map Library
     # 45 => Ricker Library
-}.freeze 
+  }.freeze 
 
-DEFAULT_BANNER = 'cropped-ihx_header.jpg'
+  DEFAULT_BANNER = 'cropped-ihx_header.jpg'
+
+  REPOSITORY_TILES = {
+    22 => 'university-archives-tile.png',
+    23 => 'rbml-tile.png',
+    24 => 'cu-historic-build-tile.png',
+    27 => 'ala-archives-tile.png',
+    31 => 'sousa-tile.png',
+    32 => 'map-library-tile.png',
+    54 => 'ihlc-tile.png',
+    44 => 'preservation-services-tile.png',
+    45 => 'ricker-library-tile.png',
+    72 => 'university-library-tile.png',
+    75 => 'mpal-tile.png',
+    78 => 'aces-tile.png'
+  }.freeze 
+
+  DEFAULT_TILE = 'university-library-tile.png' 
 
   def repository_banner(repository)
     REPOSITORY_BANNERS.fetch(repository.id, DEFAULT_BANNER)
   end
+
+  def repository_tile(repository)
+    REPOSITORY_TILES.fetch(repository.id, DEFAULT_TILE)
+  end
+  
 end
