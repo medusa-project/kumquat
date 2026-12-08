@@ -16,11 +16,11 @@
         - if tile
           = image_tag tile,
                       class: 'repository-tile',
-                      alt: ""
+                      alt: "#{repository.title} tile"
         - else
           .repository-tile.repository-tile-placeholder
             = icon_for(:repository)
-        %span.repository-title= repository.title
+          %span.repository-title= repository.title
       .result-type-badge.mb-2
         - public_count = @public_collection_counts[repository.id] || 0
         %span.badge.badge-primary
