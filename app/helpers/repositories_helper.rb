@@ -28,7 +28,7 @@ module RepositoriesHelper
     32 => 'map-library-tile.png',
     54 => 'ihlc-tile.png',
     44 => 'preservation-services-tile.png',
-    45 => 'ricker-library-tile.png',
+    45 => 'ricker-tile.png',
     72 => 'university-library-tile.png',
     75 => 'mpal-tile.png',
     78 => 'aces-tile.png'
