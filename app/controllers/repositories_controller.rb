@@ -3,6 +3,9 @@ class RepositoriesController < WebsiteController
   before_action :set_sanitized_params
   
   include SearchHelper
+  ##
+  # exclude Medusa Admin Repo as that is just for testing purposes
+  EXCLUDED_REPOSITORY_IDS = [28].freeze
 
   def index
     # Get all collections that are part of Digital Special Collections
@@ -34,6 +37,7 @@ class RepositoriesController < WebsiteController
       # Get distinct repository IDs from public collections (optimized to reduce API calls)
       repository_ids = Collection.where(public_in_medusa: true, published_in_dls: true)
                                 .where.not(medusa_repository_id: nil)
+                                .where.not(medusa_repository_id: EXCLUDED_REPOSITORY_IDS)
                                 .distinct
                                 .pluck(:medusa_repository_id)
       
