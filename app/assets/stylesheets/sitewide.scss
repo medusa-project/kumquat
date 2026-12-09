@@ -198,7 +198,7 @@ div.alert ul {
 
 .repository-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 170px));
+  grid-template-columns: repeat(7, minmax(0, 140px));
   justify-content: space-between;
   gap: 1.5rem;
   width: 100%;
@@ -243,12 +243,12 @@ div.alert ul {
 
 @media (max-width: 991.98px) {
   .repository-grid {
-    grid-template-columns: repeat(3, minmax(0, 170px));
+    grid-template-columns: repeat(3, minmax(0, 140px));
   }
 }
 
 @media (max-width: 575.98px) {
   .repository-grid {
-    grid-template-columns: repeat(2, minmax(0, 170px));
+    grid-template-columns: repeat(2, minmax(0, 140px));
   }
 }
