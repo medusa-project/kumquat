@@ -11,6 +11,7 @@ class RepositoriesController < WebsiteController
     # Get all collections that are part of Digital Special Collections
     collections = Collection.where(public_in_medusa: true, published_in_dls: true)
                             .where.not(medusa_repository_id: nil)
+                            .where.not(medusa_repository_id: EXCLUDED_REPOSITORY_IDS)
     
     # Get unique repositories from these collections
     repositories_hash = {}
