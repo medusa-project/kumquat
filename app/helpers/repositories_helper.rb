@@ -23,6 +23,7 @@ module RepositoriesHelper
     22 => 'university-archives-tile.png',
     23 => 'rbml-tile.png',
     24 => 'cu-historic-build-tile.png',
+    25 => 'hpnl-tile.png',
     27 => 'ala-archives-tile.png',
     31 => 'sousa-tile.png',
     32 => 'map-library-tile.png',
