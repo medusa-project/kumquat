@@ -73,6 +73,14 @@ body#landing {
       color: black;
     }
   }
+  .dl-collections-banner {
+    aspect-ratio: 15 / 4;
+    object-fit: cover;
+
+    @media (min-width: 992px) {
+      aspect-ratio: 15 / 2;
+    }
+  }
   .card-img-overlay {
     padding: 0;
     position: relative;
