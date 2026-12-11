@@ -20,9 +20,9 @@ module RepositoriesHelper
   DEFAULT_BANNER = 'cropped-ihx_header.jpg'
 
   REPOSITORY_TILES = {
-    22 => 'university-archives-tile.png',
+    22 => 'university-archives-tile.png', #todo: update
     23 => 'rbml.jpg',
-    24 => 'cu-historic-build-tile.png',
+    24 => 'cu-historic-build-tile.png', #todo: update
     25 => 'hpnl.jpg',
     27 => 'ALA.jpg',
     31 => 'sousa.jpg',
