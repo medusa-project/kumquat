@@ -21,8 +21,4 @@
           .repository-tile.repository-tile-placeholder
             = icon_for(:repository)
           %span.repository-title= repository.title
-      .result-type-badge.mb-2
-        - public_count = @public_collection_counts[repository.id] || 0
-        %span.badge.badge-primary
-          #{public_count} #{'Collection'.pluralize(public_count)}
-
+      
