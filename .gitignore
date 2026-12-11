@@ -24,3 +24,6 @@
 # Ignore backup of UV versions 
 /public/universalviewer_backup_v2.0.2/
 /public/universalviewer_backup_v4.0.25/
+
+# Ignore macOS metadata file
+.DS_Store
