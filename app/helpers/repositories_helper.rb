@@ -21,18 +21,18 @@ module RepositoriesHelper
 
   REPOSITORY_TILES = {
     22 => 'university-archives-tile.png',
-    23 => 'rbml-tile.png',
+    23 => 'rbml.jpg',
     24 => 'cu-historic-build-tile.png',
-    25 => 'hpnl-tile.png',
-    27 => 'ala-archives-tile.png',
-    31 => 'sousa-tile.png',
-    32 => 'map-library-tile.png',
-    54 => 'ihlc-tile.png',
-    44 => 'preservation-services-tile.png',
-    45 => 'ricker-tile.png',
-    72 => 'university-library-tile.png',
-    75 => 'mpal-tile.png',
-    78 => 'aces-tile.png'
+    25 => 'hpnl.jpg',
+    27 => 'ALA.jpg',
+    31 => 'sousa.jpg',
+    32 => 'map.jpg',
+    54 => 'ihlc.jpg',
+    44 => 'preservation.jpg',
+    45 => 'ricker.jpg',
+    72 => 'unilib.jpg',
+    75 => 'mpal.jpg',
+    78 => 'aces.jpg'
   }.freeze 
 
   def repository_banner(repository)
@@ -40,6 +40,7 @@ module RepositoriesHelper
   end
 
   def repository_tile(repository)
-    REPOSITORY_TILES[repository.id]
+    filename = REPOSITORY_TILES[repository.id]
+    "repo_tiles/#{filename}" if filename 
   end
 end
